@@ -1,0 +1,118 @@
+[
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "AUDCAD",
+    "為替レート関数": 0.9185719999999999
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "AUDCHF",
+    "為替レート関数": 0.5225
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "AUDJPY",
+    "為替レート関数": 100.26050000000001
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "AUDNZD",
+    "為替レート関数": 1.1389
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "AUDUSD",
+    "為替レート関数": 0.65865
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "CADCHF",
+    "為替レート関数": 0.5689
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "CADJPY",
+    "為替レート関数": 109.165
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "CHFJPY",
+    "為替レート関数": 191.87630000000001
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "EURAUD",
+    "為替レート関数": 1.7699049999999998
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "EURCAD",
+    "為替レート関数": 1.625595
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "EURCHF",
+    "為替レート関数": 0.924825
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "EURGBP",
+    "為替レート関数": 0.87845
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "EURJPY",
+    "為替レート関数": 177.453
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "EURNZD",
+    "為替レート関数": 2.01585
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "EURUSD",
+    "為替レート関数": 1.16577291
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "GBPAUD",
+    "為替レート関数": 2.014805
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "GBPCAD",
+    "為替レート関数": 1.85059
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "GBPCHF",
+    "為替レート関数": 1.05276
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "GBPJPY",
+    "為替レート関数": 202.00750000000002
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "GBPNZD",
+    "為替レート関数": 2.294585
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "GBPUSD",
+    "為替レート関数": 1.32704
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "NZDCAD",
+    "為替レート関数": 0.8065049999999999
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "NZDCHF",
+    "為替レート関数": 0.4587
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "NZDJPY",
+    "為替レート関数": 88.02650000000001
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "NZDUSD",
+    "為替レート関数": 0.578325
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "USDCAD",
+    "為替レート関数": 1.39453
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "USDCHF",
+    "為替レート関数": 0.7933199999999999
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "USDJPY",
+    "為替レート関数": 152.22400000000002
+  },
+  {
+    "Wed Oct 29 2025 03:37:28 GMT+0900 (Japan Standard Time)": "BTCJPY",
+    "為替レート関数": 17502959.07
+  }
+]
